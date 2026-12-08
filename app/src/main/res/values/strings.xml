@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تله‌صف</string>
+    <string name="accessibility_description">فقط متن پیام‌های صف فعال را در فیلد تایپ تلگرام جایگذاری (Paste) می‌کند و پس از ارسال توسط کاربر، پیام بعدی را وارد می‌کند.</string>
+</resources>
